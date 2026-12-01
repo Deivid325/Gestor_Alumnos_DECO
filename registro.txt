@@ -1,0 +1,2 @@
+Registro de alumnos
+Campos: nombre, curso y fecha de alta.
